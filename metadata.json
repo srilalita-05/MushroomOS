@@ -1,0 +1,6 @@
+{
+  "name": "MushroomOS",
+  "description": "An enterprise Manufacturing Execution System (MES) for managing mushroom compost production, New Bagasse Receiving, and Phase 0A processing with rigorous quality controls.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
